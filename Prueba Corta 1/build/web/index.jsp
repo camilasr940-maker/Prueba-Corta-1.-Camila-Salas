@@ -15,7 +15,7 @@
 </head>
 <body>
     <div class="container my-5">
-        <h1 class="mb-4">📚 Listado de Libros (CRUD)</h1>
+        <h1 class="mb-4">📚 Listado de Libros </h1>
         
         <a href="form_libro.jsp" class="btn btn-primary mb-3">
             <i class="bi bi-plus-circle"></i> Crear Nuevo Libro
